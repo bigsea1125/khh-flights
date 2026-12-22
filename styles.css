@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --ink: #183135;
-  --muted: #506466;
-  --dark: #102d30;
-  --accent: #006b60;
-  --teal: #9be1ce;
-  --line: #dce6e3;
-  --paper: #f4f7f5;
+  --ink: #16283d;
+  --muted: #52667a;
+  --dark: #0f294a;
+  --accent: #0266c8;
+  --teal: #8ed1fc;
+  --line: #d9e4f0;
+  --paper: #f3f7fb;
   font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
   font-synthesis: none;
   color: var(--ink);
@@ -33,10 +33,9 @@ a { color: inherit; }
 .plane { display: block; width: 18px; height: 19px; background: currentColor; clip-path: polygon(48% 0, 57% 8%, 59% 39%, 97% 70%, 97% 81%, 58% 62%, 58% 83%, 72% 94%, 72% 100%, 50% 94%, 28% 100%, 28% 94%, 42% 83%, 42% 62%, 3% 81%, 3% 70%, 41% 39%, 42% 8%); transform: rotate(40deg); }
 .nav-link { font-size: .9rem; color: var(--muted); text-decoration: none; }
 .nav-link:hover, .source-links a:hover { text-decoration: underline; text-underline-offset: .23em; }
-.private { display: inline-flex; align-items: center; gap: .45rem; color: #235a51; background: #e9f5ef; border: 1px solid #d5ebe0; font-size: .82rem; font-weight: 650; border-radius: 99px; padding: .32rem .7rem; white-space: nowrap; }
+.hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 76% 28%, #1c4c85 0, #133661 36%, #0f294a 70%); color: #f7fbff; }
 .lock { width: 10px; height: 8px; border: 1.4px solid currentColor; border-radius: 2px; display: inline-block; position: relative; margin-top: 4px; }
 .lock::before { content: ""; position: absolute; left: 1px; top: -5px; width: 6px; height: 5px; border: 1.4px solid currentColor; border-bottom: 0; border-radius: 4px 4px 0 0; }
-.hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 76% 28%, #1a4849 0, #123639 36%, #102d30 70%); color: #f7fffd; }
 .hero-inner { min-height: 277px; display: flex; align-items: center; position: relative; }
 .hero-copy { padding: 3rem 0 4.6rem; position: relative; z-index: 1; }
 .eyebrow { font-size: .84rem; font-weight: 650; color: var(--teal); letter-spacing: .13em; margin-bottom: .65rem; }
