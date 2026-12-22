@@ -42,26 +42,27 @@ async function fetchGoogleFlight(airport, start, end) {
       arrival_id: airport,
       outbound_date: start,
       return_date: end,
-      stops: "1",
+      stops: "0",
       currency: "TWD",
       hl: "zh-tw",
       api_key: SERPAPI_KEY
     });
-    const apiUrl = "https://" + "https://serpapi.com?" + params.toString();
+    const apiUrl = new Array("https:", "", "serpapi.com", "search.json?").join("/") + params.toString();
     const res = await fetch(apiUrl);
     if (!res.ok) return null;
     const json = await res.json();
     const best = json.best_flights?.at(0) || json.other_flights?.at(0);
-    if (!best || !best.price) return null;
-    const airline = best.flights?.at(0)?.airline ?? "直飛航班";
-    return { priceTwd: Number(best.price), airline };
+const price = best?.price ?? json.price_insights?.lowest_price;
+if (!price) return null;
+const airline = best?.flights?.at(0)?.airline ?? "Google Flights直飛";
+return { priceTwd: Number(price), airline };
   } catch {
     return null;
   }
 }
 async function fetchBotExchangeRate() {
   try {
-    const botUrl = "https://" + "https://bot.com.tw/xrt?Lang=zh-TW";
+               const botUrl = new Array("https:", "", "rate." + "bot.com.tw", "xrt?Lang=zh-TW").join("/");
     const res = await fetch(botUrl);
     const html = await res.text();
     const match = html.match(/美金 \(USD\)[\s\S]*?<td data-table="本行即期賣出"[^>]*>([\d.]+)<\/td>/);
@@ -131,7 +132,7 @@ async function main() {
         ? (realData.airline + " (Google Flights即時)")
         : (dest.defaultAirline ?? "直飛航班");
 
-      const tripBase = "https://" + "https://trip.com";
+                      const tripBase = new Array("https:", "", "tw." + "trip.com", "flights", "showfarefirst?dcity=KHH&acity=").join("/");
       const tripUrl = tripBase + airport + "&ddate=" + start + "&rdate=" + endDate + "&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD";
 
       if (realData && finalTwd <= Math.round(baseTwd * 0.85)) {
