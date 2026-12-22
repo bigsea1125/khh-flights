@@ -19,7 +19,7 @@
       </a>
       <div class="nav-right">
         <a class="nav-link" href="#sources">資料來源</a>
-        <span class="private"><i class="lock" aria-hidden="true"></i> 每日自動更新</span>
+        <button type="button" class="private" id="open-notify-btn" style="border:1px solid #d5ebe0;">🔔 手機降價通知</button>
       </div>
     </div>
   </header>
@@ -151,6 +151,30 @@
         <button class="detail-button" id="price-reset" type="button" hidden>還原原始價格</button>
       </div>
     </form>
+  </dialog>
+    <dialog id="notify-dialog" aria-labelledby="notify-title" style="width:min(100% - 2rem, 32rem); border:1px solid var(--line); border-radius:16px; padding:1.3rem; background:#fff; color:var(--ink);">
+    <div class="price-heading">
+      <div>
+        <h2 id="notify-title" style="font-size:1.35rem;">🔔 訂閱手機破盤降價通知</h2>
+        <p style="color:var(--muted); font-size:.88rem;">當系統抓到機票低於基準 15% 時，手機自動跳通知</p>
+      </div>
+      <button class="close-dialog" id="notify-close" type="button" aria-label="關閉">×</button>
+    </div>
+    <div style="margin-top:1rem; font-size:.9rem; line-height:1.6;">
+      <p><strong>第 1 步：下載免費推播接收器（ntfy）</strong><br>完全免費、免註冊帳號、不需留任何個資（請於手機商店搜尋 <strong>ntfy</strong>）：</p>
+      <div class="quote-links" style="margin-bottom:1rem;">
+        <a class="secondary" href="https://ntfy.sh" target="_blank" rel="noopener noreferrer">前往 ntfy 官網下載 (iOS / Android)</a>
+      </div>
+      <p><strong>第 2 步：點選並複製你想追蹤的地區頻道</strong></p>
+      <div style="display:grid; gap:.5rem; margin:.6rem 0 1rem;">
+        <button type="button" class="secondary copy-topic" data-topic="khh-alert-jp" style="margin:0; text-align:left;">🇯🇵 日本線（東京/大阪/沖繩/神戶等）→ 點此複製：khh-alert-jp</button>
+        <button type="button" class="secondary copy-topic" data-topic="khh-alert-kr" style="margin:0; text-align:left;">🇰🇷 韓國線（首爾/釜山/濟州島）→ 點此複製：khh-alert-kr</button>
+        <button type="button" class="secondary copy-topic" data-topic="khh-alert-sea" style="margin:0; text-align:left;">🌴 東南亞線（曼谷/峴港/胡志明/星馬等）→ 點此複製：khh-alert-sea</button>
+        <button type="button" class="secondary copy-topic" data-topic="khh-alert-cn" style="margin:0; text-align:left;">🏙️ 港澳大陸線（香港/澳門/上海/廈門等）→ 點此複製：khh-alert-cn</button>
+      </div>
+      <p id="copy-feedback" style="color:var(--accent); font-weight:700; min-height:1.4em;"></p>
+      <p style="color:var(--muted); font-size:.85rem;"><strong>第 3 步：</strong>打開手機上的 <strong>ntfy App</strong> → 點右下角 <strong>「+」</strong> → 貼上剛剛複製的頻道代碼 → 按「訂閱」即完成！</p>
+    </div>
   </dialog>
   <footer class="footer"><div class="shell"><strong>高雄直飛比價</strong><span>單人旅遊預算試算・全年動態更新</span></div></footer>
 </body>
