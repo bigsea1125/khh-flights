@@ -61,19 +61,19 @@ select:hover, .money-input:hover { border-color: #8da9a2; }
 .money-input:focus-within { outline: 3px solid #158f7d; outline-offset: 4px; }
 .money-input input:focus { outline: none; }
 .primary { min-height: 46px; padding: .55rem .7rem; border: 1px solid var(--accent); border-radius: 9px; background: var(--accent); color: #fff; font-weight: 750; display: flex; align-items: center; justify-content: center; gap: .6rem; }
-.primary:hover { background: #00584e; }
+.primary:hover { background: #d9531e; }
 .search-icon { display: inline-block; width: 13px; height: 13px; border: 1.6px solid currentColor; border-radius: 50%; position: relative; margin-right: 2px; }
 .search-icon::after { content: ""; position: absolute; width: 6px; height: 1.6px; border-radius: 1px; background: currentColor; transform: rotate(45deg); top: 10px; left: 8px; }
 .results { margin-top: 2.25rem; }
 .results-header { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .85rem 1rem; margin-bottom: 1rem; }
 .results-header h2 { font-size: 1.55rem; display: flex; align-items: center; gap: .65rem; }
-.count { font-size: .82rem; color: #145b52; background: #e3f1eb; border-radius: 99px; font-weight: 700; padding: .15rem .6rem; }
+.count { font-size: .82rem; color: #0a2239; background: #e1f1fb; border-radius: 99px; font-weight: 700; padding: .15rem .6rem; }
 #result-summary { color: var(--muted); font-size: .92rem; margin-top: .26rem; }
 .result-controls { display: flex; gap: .6rem; }
 .result-controls select { min-height: 41px; background: #fff; font-size: .9rem; }
-.snapshot { display: flex; align-items: center; gap: .7rem; padding: .68rem .8rem; margin-bottom: .95rem; border: 1px solid #d8e8e1; border-radius: 9px; background: #eaf4ef; color: #345653; font-size: .85rem; }
+.snapshot { display: flex; align-items: center; gap: .7rem; padding: .68rem .8rem; margin-bottom: .95rem; border: 1px solid #c5e3f6; border-radius: 9px; background: #e8f4fc; color: #1b3b55; font-size: .85rem; }
 .snapshot div { display: flex; gap: .15rem .7rem; flex-wrap: wrap; }
-.snapshot strong { color: #1f554e; }
+.snapshot strong { color: #0a2239; }
 .snapshot-mark { flex: 0 0 16px; text-align: center; font-size: .71rem; font-weight: 750; border: 1px solid #548075; height: 16px; line-height: 14px; border-radius: 50%; }
 .table-wrap { border: 1px solid var(--line); border-radius: 13px; overflow: hidden; background: #fff; }
 table { width: 100%; border-collapse: collapse; }
@@ -82,7 +82,7 @@ td { padding: .85rem 1.1rem; border-top: 1px solid var(--line); vertical-align: 
 th:last-child, td.total { text-align: right; }
 th:first-child { width: 24%; }
 .destination-cell { display: flex; align-items: center; gap: .64rem; }
-.airport { width: 45px; height: 37px; display: inline-grid; place-items: center; flex: 0 0 auto; border-radius: 8px; color: #285d56; background: #e9f3ee; font-family: system-ui, sans-serif; font-weight: 780; font-size: .77rem; letter-spacing: .06em; }
+.airport { width: 45px; height: 37px; display: inline-grid; place-items: center; flex: 0 0 auto; border-radius: 8px; color: #0a2239; background: #e1f1fb; font-family: system-ui, sans-serif; font-weight: 780; font-size: .77rem; letter-spacing: .06em; }
 .destination-cell strong { font-size: 1.03rem; }
 .cell-value { display: block; font-size: .94rem; font-weight: 740; }
 .cell-note { display: block; color: var(--muted); font-size: .82rem; margin-top: .15rem; }
@@ -90,11 +90,11 @@ th:first-child { width: 24%; }
 .booking-price .cell-value { color: var(--ink); }
 .booking-action { font-size: .85rem; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
 .booking-price:hover .cell-value { color: var(--accent); text-decoration: underline; text-underline-offset: .18em; }
-.bag { display: inline-block; font-size: .81rem; background: #e7f3eb; color: #245e50; padding: .22rem .52rem; border-radius: 5px; font-weight: 720; }
+..bag { display: inline-block; font-size: .81rem; background: #e1f1fb; color: #0a2239; padding: .22rem .52rem; border-radius: 5px; font-weight: 720; }
 .total .cell-value { font-size: 1.22rem; color: var(--accent); letter-spacing: -.015em; white-space: nowrap; }
-.package-booking { display: inline-block; margin-top: .4rem; padding: .26rem .58rem; border-radius: .35rem; border: 1px solid #9abdb1; background: #e7f3eb; color: var(--accent); font-size: .88rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
-.package-booking:hover { background: #d8eee2; text-decoration: underline; text-underline-offset: .18em; }
-.detail-button { border: 0; background: transparent; color: #38655d; padding: .2rem 0; margin-top: .15rem; font-size: .82rem; text-decoration: underline; text-underline-offset: .16em; }
+.package-booking { display: inline-block; margin-top: .4rem; padding: .26rem .58rem; border-radius: .35rem; border: 1px solid #f8b896; background: #fff3ec; color: var(--accent); font-size: .88rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
+.package-booking:hover { background: #ffe4d4; text-decoration: underline; text-underline-offset: .18em; }
+.detail-button { border: 0; background: transparent; color: #2c5270; padding: .2rem 0; margin-top: .15rem; font-size: .82rem; text-decoration: underline; text-underline-offset: .16em; }
 .row-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: .15rem .65rem; }
 .update-price { color: var(--accent); font-weight: 750; }
 .num { font-variant-numeric: tabular-nums; }
