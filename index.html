@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d30">
+  <meta name="description" content="從高雄小港出發，支援未來 12 個月、任意天數與預算即時排序直飛來回機票、托運與住宿。">
+  <title>高雄直飛比價｜全年動態比價</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#criteria">跳到比價條件</a>
+  <header class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="./" aria-label="高雄直飛比價首頁">
+        <span class="brand-mark" aria-hidden="true"><i class="plane"></i></span>
+        <span>高雄小港 <small>KHH</small></span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="#sources">資料來源</a>
+        <span class="private"><i class="lock" aria-hidden="true"></i> 每日自動更新</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="page-title">
+    <div class="shell hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">高雄出發・直飛來回</p>
+        <h1 id="page-title">高雄直飛比價</h1>
+        <p class="hero-subtitle">全年 12 個月動態更新，一起算進托運和住宿，隨時按總價排序。</p>
+        <p id="route-total" class="hero-coverage"></p>
+      </div>
+      <canvas id="routes" width="510" height="270" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <main class="shell" id="main">
+    <section class="query" aria-labelledby="criteria">
+      <div class="query-title">
+        <h2 id="criteria">設定旅程</h2>
+        <p>單人・經濟艙・新台幣（支援全年任意月份與天數即時排序）</p>
+      </div>
+      <form id="search-form">
+        <div class="field">
+          <label for="month">出發月份</label>
+          <div class="select-wrap"><select id="month" name="month"></select></div>
+        </div>
+        <div class="field">
+          <label for="days">旅行天數</label>
+          <div class="select-wrap"><select id="days" name="days"></select></div>
+        </div>
+        <div class="field budget-field">
+          <label for="budget">旅程預算上限</label>
+          <div class="money-input"><span aria-hidden="true">NT$</span><input id="budget" name="budget" type="number" min="1" step="1" inputmode="numeric" placeholder="不限"></div>
+        </div>
+        <button class="primary" type="submit"><i class="search-icon" aria-hidden="true"></i> 開始比價</button>
+      </form>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-header">
+        <div>
+          <h2 id="results-title" tabindex="-1">比價結果 <span class="count" id="result-count" aria-live="polite" hidden></span></h2>
+          <p id="result-summary" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+        <div class="result-controls">
+          <div class="select-wrap">
+            <label for="destination" class="sr-only">篩選目的地</label>
+            <select id="destination"><option value="">所有目的地</option></select>
+          </div>
+          <div class="select-wrap">
+            <label for="sort" class="sr-only">總價排序</label>
+            <select id="sort">
+              <option value="asc">總價由低到高</option>
+              <option value="desc">總價由高到低</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="snapshot">
+        <span class="snapshot-mark" aria-hidden="true">i</span>
+        <div><strong>動態報價庫</strong><span id="snapshot-time">載入最新報價中...</span><span>所有航點皆依「機票＋住宿」估算總價即時排序。點選「訂購機＋酒」或各明細連結可帶入指定天數前往 Trip.com 確認即時庫存。</span></div>
+      </div>
+      <p id="price-status" class="sr-only" role="status" aria-live="polite"></p>
+
+      <div class="table-wrap" id="table-wrap" hidden>
+        <table>
+          <caption class="sr-only">高雄直飛來回機票與住宿的估算總價</caption>
+          <thead><tr>
+            <th scope="col">目的地</th><th scope="col">來回機票</th><th scope="col">托運行李</th><th scope="col">住宿試算</th><th scope="col" id="total-header" aria-sort="ascending">總價估算</th>
+          </tr></thead>
+          <tbody id="result-rows"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <h3 id="empty-title"></h3>
+        <p id="empty-copy"></p>
+        <button class="secondary" type="button" id="empty-action" hidden></button>
+      </div>
+    </section>
+
+    <section class="sources" id="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">資料來源與計價</h2>
+      <p>航點名單參考高雄機場定期班表、航線資料及航空公司新航線公告（含 2027/1/1 星宇航空高雄直飛神戶、沖繩新航線）。實際飛航日與機位請以訂購頁為準。</p>
+      <p>本系統每日透過自動化排程更新臺灣銀行即期匯率與各月份參考報價。若使用者選擇的天數無精確日期快照，系統會以「該航點當月最低直飛機票價＋每晚住宿參考價 × 晚數」自動試算，確保全年 12 個月、所有天數皆可直接比價排序。</p>
+      <div class="source-links">
+        <a href="https://kia.gov.tw" target="_blank" rel="noopener noreferrer">高雄機場定期班表</a>
+        <a href="https://flightsfrom.com" target="_blank" rel="noopener noreferrer">直飛航點</a>
+        <a href="https://starlux-airlines.com" target="_blank" rel="noopener noreferrer">星宇高雄新航線公告</a>
+        <a href="https://trip.com" target="_blank" rel="noopener noreferrer">Trip.com</a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="price-dialog" aria-labelledby="price-title" aria-describedby="price-trip">
+    <div class="price-heading">
+      <div>
+        <h2 id="price-title">更新價格</h2>
+        <p id="price-trip"></p>
+      </div>
+      <button class="close-dialog" id="price-close" type="button" aria-label="關閉更新價格" autofocus>×</button>
+    </div>
+    <p class="price-help">選擇出發日期，到 Trip.com 查價，再填入新台幣結帳金額。更新會保存在您的瀏覽器並即時參與排序。</p>
+    <form id="price-form">
+      <div class="field price-date-field">
+        <label for="price-date">出發日期</label>
+        <input id="price-date" type="date" required>
+      </div>
+      <div class="quote-links">
+        <a class="secondary" id="flight-quote" target="_blank" rel="noopener noreferrer">查來回機票</a>
+        <a class="secondary" id="hotel-quote" target="_blank" rel="noopener noreferrer">查住宿</a>
+        <a class="secondary" id="package-quote" target="_blank" rel="noopener noreferrer">查機＋酒套裝</a>
+      </div>
+      <div class="price-fields">
+        <div class="field">
+          <label for="flight-total">來回機票含托運</label>
+          <div class="money-input"><span aria-hidden="true">NT$</span><input id="flight-total" type="number" min="1" max="9999999" step="1" inputmode="numeric" required></div>
+        </div>
+        <div class="field">
+          <label id="hotel-label" for="hotel-total">整段住宿含稅</label>
+          <div class="money-input"><span aria-hidden="true">NT$</span><input id="hotel-total" type="number" min="0" max="9999999" step="1" inputmode="numeric" required></div>
+        </div>
+      </div>
+      <label class="confirm-bags"><input id="confirm-bags" type="checkbox" required> 我已確認去回程皆為直飛，且都有計入托運費用</label>
+      <p class="price-tally" id="price-tally" aria-live="polite"></p>
+      <p class="price-error" id="price-error" role="alert" hidden></p>
+      <div class="price-actions">
+        <button class="primary" type="submit">儲存價格</button>
+        <button class="detail-button" id="price-reset" type="button" hidden>還原原始價格</button>
+      </div>
+    </form>
+  </dialog>
+  <footer class="footer"><div class="shell"><strong>高雄直飛比價</strong><span>單人旅遊預算試算・全年動態更新</span></div></footer>
+</body>
+</html>
