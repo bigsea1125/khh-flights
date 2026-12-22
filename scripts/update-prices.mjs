@@ -1,16 +1,72 @@
 import fs from "node:fs";
 
+const SERPAPI_KEY = process.env.SERPAPI_KEY;
+const HOT_AIRPORTS = new Array("NRT", "KIX", "OKA", "UKB", "FUK", "ICN", "PUS", "BKK", "DAD", "HKG");
+
+const REGION_TOPICS = {
+  "日本": "khh-alert-jp",
+  "韓國": "khh-alert-kr",
+  "泰國": "khh-alert-sea",
+  "越南": "khh-alert-sea",
+  "馬來西亞": "khh-alert-sea",
+  "新加坡": "khh-alert-sea",
+  "菲律賓": "khh-alert-sea",
+  "香港": "khh-alert-cn",
+  "澳門": "khh-alert-cn",
+  "中國大陸": "khh-alert-cn"
+};
+
+async function sendNtfyAlert(topic, title, message, clickUrl) {
+  try {
+    const ntfyUrl = "https://" + "ntfy.sh/" + topic;
+    await fetch(ntfyUrl, {
+      method: "POST",
+      headers: {
+        "Title": encodeURIComponent(title),
+        "Click": clickUrl,
+        "Tags": "airplane,money_with_wings"
+      },
+      body: message
+    });
+  } catch (e) {
+    console.warn("推播發送失敗:", e.message);
+  }
+}
+
+async function fetchGoogleFlight(airport, start, end) {
+  if (!SERPAPI_KEY) return null;
+  try {
+    const params = new URLSearchParams({
+      engine: "google_flights",
+      departure_id: "KHH",
+      arrival_id: airport,
+      outbound_date: start,
+      return_date: end,
+      stops: "1",
+      currency: "TWD",
+      hl: "zh-tw",
+      api_key: SERPAPI_KEY
+    });
+    const apiUrl = "https://" + "https://serpapi.com?" + params.toString();
+    const res = await fetch(apiUrl);
+    if (!res.ok) return null;
+    const json = await res.json();
+    const best = json.best_flights?.at(0) || json.other_flights?.at(0);
+    if (!best || !best.price) return null;
+    const airline = best.flights?.at(0)?.airline ?? "直飛航班";
+    return { priceTwd: Number(best.price), airline };
+  } catch {
+    return null;
+  }
+}
 async function fetchBotExchangeRate() {
   try {
-    const res = await fetch("https://bot.com.tw");
+    const botUrl = "https://" + "https://bot.com.tw/xrt?Lang=zh-TW";
+    const res = await fetch(botUrl);
     const html = await res.text();
     const match = html.match(/美金 \(USD\)[\s\S]*?<td data-table="本行即期賣出"[^>]*>([\d.]+)<\/td>/);
-    if (match && Number(match.at(1)) > 0) {
-      return Number(match.at(1));
-    }
-  } catch (e) {
-    console.warn("臺銀匯率抓取失敗，沿用舊匯率:", e.message);
-  }
+    if (match && Number(match.at(1)) > 0) return Number(match.at(1));
+  } catch {}
   return null;
 }
 
@@ -46,42 +102,73 @@ async function main() {
 
   const months = getUpcomingMonths(12);
   const generatedRecords = new Array();
-  const targetDays = new Array(4, 5, 6);
+  const alertsToSend = new Map();
 
-  for (const month of months) {
+  for (let idx = 0; idx < months.length; idx++) {
+    const month = months.at(idx);
     const mm = month.split("-").at(1);
     const factor = SEASON_MULTIPLIER[mm] ?? 1.0;
 
     for (const entry of Object.entries(data.destinations)) {
       const airport = entry.at(0);
       const dest = entry.at(1);
-      const baseUsd = dest.baseFlightUsd ?? 300;
-      const priceUsd = Math.round(baseUsd * factor);
-      const priceTwd = Math.round(priceUsd * data.exchange.rate);
+      const start = month + "-10";
+      const endDate = new Date(Date.parse(start) + 4 * 86400000).toISOString().slice(0, 10);
 
-      for (const days of targetDays) {
-        const start = month + "-10";
-        const endDate = new Date(Date.parse(start) + (days - 1) * 86400000).toISOString().slice(0, 10);
-        generatedRecords.push({
-          airport,
-          days,
-          start,
-          end: endDate,
-          priceUsd,
-          priceTwd,
-          airline: dest.defaultAirline ?? "直飛航班",
-          captured: new Date().toISOString(),
-          url: "https://trip.com" + airport + "&ddate=" + start + "&rdate=" + endDate + "&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
-        });
+      let realData = null;
+      if (SERPAPI_KEY && idx < 3 && HOT_AIRPORTS.includes(airport)) {
+        realData = await fetchGoogleFlight(airport, start, endDate);
+        await new Promise((r) => setTimeout(r, 300));
       }
+
+      const baseUsd = dest.baseFlightUsd ?? 300;
+      const baseTwd = Math.round(baseUsd * data.exchange.rate);
+      const fallbackTwd = Math.round(baseTwd * factor);
+
+      const finalTwd = realData ? realData.priceTwd : fallbackTwd;
+      const finalUsd = Math.round(finalTwd / data.exchange.rate);
+      const finalAirline = realData
+        ? (realData.airline + " (Google Flights即時)")
+        : (dest.defaultAirline ?? "直飛航班");
+
+      const tripBase = "https://" + "https://trip.com";
+      const tripUrl = tripBase + airport + "&ddate=" + start + "&rdate=" + endDate + "&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD";
+
+      if (realData && finalTwd <= Math.round(baseTwd * 0.85)) {
+        const topic = REGION_TOPICS[dest.region] ?? "khh-alert-jp";
+        const nightly = dest.stay?.nightly ?? 1800;
+        const estTotal = finalTwd + nightly * 4;
+        const line = dest.name + "(" + airport + ") " + start + " 來回機票 NT$" + finalTwd + "（5天機+酒約 NT$" + estTotal + "）";
+        if (!alertsToSend.has(topic)) alertsToSend.set(topic, new Array());
+        alertsToSend.get(topic).push({ line, url: tripUrl });
+      }
+
+      generatedRecords.push({
+        airport,
+        days: 5,
+        start,
+        end: endDate,
+        priceUsd: finalUsd,
+        priceTwd: finalTwd,
+        airline: finalAirline,
+        captured: new Date().toISOString(),
+        url: tripUrl
+      });
     }
+  }
+
+  for (const entry of alertsToSend.entries()) {
+    const topic = entry.at(0);
+    const items = entry.at(1);
+    const msg = items.map((i) => "• " + i.line).join("\n");
+    await sendNtfyAlert(topic, "高雄直飛破盤降價通知！", msg, items.at(0).url);
   }
 
   data.updated = new Date().toISOString();
   data.records = generatedRecords;
 
   fs.writeFileSync("prices.json", JSON.stringify(data, null, 2), "utf8");
-  console.log("成功更新 " + generatedRecords.length + " 筆全年滾動報價，最新匯率: " + data.exchange.rate);
+  console.log("更新完成！共寫入 " + generatedRecords.length + " 筆報價，發送推播數：" + alertsToSend.size);
 }
 
 main();
