@@ -526,3 +526,21 @@ async function init() {
 }
 
 init();
+const notifyBtn = byId("open-notify-btn");
+const notifyDialog = byId("notify-dialog");
+const notifyClose = byId("notify-close");
+if (notifyBtn && notifyDialog) {
+  notifyBtn.addEventListener("click", () => notifyDialog.showModal());
+  notifyClose?.addEventListener("click", () => notifyDialog.close());
+  for (const btn of document.querySelectorAll(".copy-topic")) {
+    btn.addEventListener("click", async () => {
+      const topic = btn.dataset.topic;
+      try {
+        await navigator.clipboard.writeText(topic);
+        byId("copy-feedback").textContent = "已複製頻道代碼「" + topic + "」！請打開 ntfy App 貼上訂閱。";
+      } catch {
+        byId("copy-feedback").textContent = "請手動輸入頻道代碼：" + topic;
+      }
+    });
+  }
+}
