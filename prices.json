@@ -1,10 +1,6 @@
 {
   "updated": "2026-12-22T15:00:00.000Z",
-  "exchange": {
-    "rate": 33.02,
-    "captured": "2026-12-22T15:00:00.000Z",
-    "url": "https://bot.com.tw"
-  },
+  "exchange": { "rate": 33.02, "captured": "2026-12-22T15:00:00.000Z", "url": "https://bot.com.tw" },
   "destinations": {
     "HKG": { "name": "香港", "region": "香港", "city": "Hong Kong", "cityUrl": "https://trip.com", "baseFlightUsd": 230, "defaultAirline": "香港快運航空", "stay": { "name": "香港悅品海景飯店", "area": "觀塘地區", "nightly": 2445, "star": 4, "url": "https://trip.com" } },
     "MFM": { "name": "澳門", "region": "澳門", "city": "Macau", "cityUrl": "https://trip.com", "baseFlightUsd": 210, "defaultAirline": "澳門航空", "stay": { "name": "悠客棧", "area": "澳門", "nightly": 2170, "star": 3, "url": "https://trip.com" } },
@@ -34,13 +30,12 @@
     "SIN": { "name": "新加坡", "region": "新加坡", "city": "Singapore", "cityUrl": "https://trip.com", "baseFlightUsd": 320, "defaultAirline": "酷航／中華航空", "stay": { "name": "新加坡市區精選飯店", "area": "新加坡市中心", "nightly": 2800, "star": 3 } },
     "MNL": { "name": "馬尼拉", "region": "菲律賓", "city": "Manila", "cityUrl": "https://trip.com", "baseFlightUsd": 215, "defaultAirline": "中華航空／宿霧太平洋航空", "stay": { "name": "艾羅飯店馬尼拉", "area": "馬尼拉灣", "nightly": 850, "star": 3, "url": "https://trip.com" } },
     "PVG": { "name": "上海（浦東）", "region": "中國大陸", "city": "Shanghai", "cityUrl": "https://trip.com", "baseFlightUsd": 285, "defaultAirline": "長榮航空／中華航空／吉祥航空", "stay": { "name": "上海水星遊記民宿", "area": "浦東地區", "nightly": 950, "star": 3, "url": "https://trip.com" } },
-    "NKG": { "name": "南京", "region": "中國大陸", "city": "Nanjing", "cityUrl": "trip.com", "baseFlightUsd": 295, "defaultAirline": "中國東方航空", "stay": { "name": "南京洲漫飯店公寓", "area": "浦口地區", "nightly": 837, "star": 3, "url": "trip.com" } },
-    "NGB": { "name": "寧波", "region": "中國大陸", "city": "Ningbo", "cityUrl": "trip.com", "baseFlightUsd": 290, "defaultAirline": "春秋航空", "stay": { "name": "寧波鄞州喜來登飯店", "area": "鄞州萬達", "nightly": 1850, "star": 5, "url": "trip.com" } },
-    "XMN": { "name": "廈門", "region": "中國大陸", "city": "Xiamen", "cityUrl": "trip.com", "baseFlightUsd": 235, "defaultAirline": "廈門航空／華信航空", "stay": { "name": "廈門瑞頤大飯店", "area": "中山路地區", "nightly": 1650, "star": 5, "url": "trip.com" } },
-    "WUH": { "name": "武漢", "region": "中國大陸", "city": "Wuhan", "cityUrl": "trip.com", "baseFlightUsd": 310, "defaultAirline": "中國南方航空", "stay": { "name": "武漢空港悅居飯店", "area": "天河機場", "nightly": 650, "star": 3, "url": "trip.com" } },
-    "SZX": { "name": "深圳", "region": "中國大陸", "city": "Shenzhen", "cityUrl": "trip.com", "baseFlightUsd": 265, "defaultAirline": "中華航空／深圳航空", "stay": { "name": "無一飯店（深圳會展中心店）", "area": "會展中心/CBD", "nightly": 1250, "star": 3, "url": "trip.com" } },
-    "FOC": { "name": "福州", "region": "中國大陸", "city": "Fuzhou", "cityUrl": "trip.com", "baseFlightUsd": 245, "defaultAirline": "廈門航空", "stay": { "name": "福州亦會飯店", "area": "金融街萬達", "nightly": 797, "star": 3, "url": "trip.com" } },
-    "CKG": { "name": "重慶", "region": "中國大陸", "city": "Chongqing", "cityUrl": "trip.com", "baseFlightUsd": 325, "defaultAirline": "中國國際航空", "routeNote": "現有航班資料僅至 2027/3，夏季待確認", "routeSource": "aviability.com", "stay": { "name": "榕樹下有間飯店（重慶解放碑店）", "area": "解放碑/洪崖洞", "nightly": 678, "star": 4, "url": "trip.com" } }
-},
-"records": []
+    "NKG": { "name": "南京", "region": "中國大陸", "city": "Nanjing", "cityUrl": "https://trip.com", "baseFlightUsd": 295, "defaultAirline": "中國東方航空", "stay": { "name": "南京洲漫飯店公寓", "area": "浦口地區", "nightly": 837, "star": 3, "url": "https://trip.com" } },
+    "NGB": { "name": "寧波", "region": "中國大陸", "city": "Ningbo", "cityUrl": "https://trip.com", "baseFlightUsd": 290, "defaultAirline": "春秋航空", "stay": { "name": "寧波鄞州喜來登飯店", "area": "鄞州萬達", "nightly": 1850, "star": 5, "url": "https://trip.com" } },
+    "XMN": { "name": "廈門", "region": "中國大陸", "city": "Xiamen", "cityUrl": "https://trip.com", "baseFlightUsd": 235, "defaultAirline": "廈門航空／華信航空", "stay": { "name": "廈門瑞頤大飯店", "area": "中山路地區", "nightly": 1650, "star": 5, "url": "https://trip.com" } },
+    "WUH": { "name": "武漢", "region": "中國大陸", "city": "Wuhan", "cityUrl": "https://trip.com", "baseFlightUsd": 310, "defaultAirline": "中國南方航空", "stay": { "name": "武漢空港悅居飯店", "area": "天河機場", "nightly": 650, "star": 3, "url": "https://trip.com" } },
+    "SZX": { "name": "深圳", "region": "中國大陸", "city": "Shenzhen", "cityUrl": "https://trip.com", "baseFlightUsd": 265, "defaultAirline": "中華航空／深圳航空", "stay": { "name": "無一飯店（深圳會展中心店）", "area": "會展中心/CBD", "nightly": 1250, "star": 3, "url": "https://trip.com" } },
+    "FOC": { "name": "福州", "region": "中國大陸", "city": "Fuzhou", "cityUrl": "https://trip.com", "baseFlightUsd": 245, "defaultAirline": "廈門航空", "stay": { "name": "福州亦會飯店", "area": "金融街萬達", "nightly": 797, "star": 3, "url": "https://trip.com" } },
+    "CKG": { "name": "重慶", "region": "中國大陸", "city": "Chongqing", "cityUrl": "https://trip.com", "baseFlightUsd": 325, "defaultAirline": "中國國際航空", "routeNote": "現有航班資料僅至 2027/3，夏季待確認", "routeSource": "https://aviability.com", "stay": { "name": "榕樹下有間飯店（重慶解放碑店）", "area": "解放碑/洪崖洞", "nightly": 678, "star": 4, "url": "https://trip.com" } }
+  }
 }
