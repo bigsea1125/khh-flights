@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:38:32.434Z",
+  "updated": "2026-12-24T00:43:17.635Z",
   "exchange": {
     "rate": 33.02,
     "captured": "2026-12-22T15:00:00.000Z",
@@ -540,10 +540,10 @@
       "days": 5,
       "start": "2027-01-10",
       "end": "2027-01-14",
-      "priceUsd": 139,
-      "priceTwd": 4593,
+      "priceUsd": 165,
+      "priceTwd": 5456,
       "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:36:54.338Z",
+      "captured": "2026-12-24T00:41:19.831Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -554,7 +554,7 @@
       "priceUsd": 241,
       "priceTwd": 7974,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:36:54.338Z",
+      "captured": "2026-12-24T00:41:19.831Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -563,9 +563,9 @@
       "start": "2027-01-10",
       "end": "2027-01-14",
       "priceUsd": 307,
-      "priceTwd": 10134,
+      "priceTwd": 10126,
       "airline": "泰國亞洲航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:04.943Z",
+      "captured": "2026-12-24T00:41:24.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -576,7 +576,7 @@
       "priceUsd": 306,
       "priceTwd": 10110,
       "airline": "樂桃航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:06.866Z",
+      "captured": "2026-12-24T00:41:25.743Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -584,10 +584,10 @@
       "days": 5,
       "start": "2027-01-10",
       "end": "2027-01-14",
-      "priceUsd": 171,
-      "priceTwd": 5657,
+      "priceUsd": 158,
+      "priceTwd": 5221,
       "airline": "捷星日本航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:09.112Z",
+      "captured": "2026-12-24T00:41:28.217Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -596,9 +596,9 @@
       "start": "2027-01-10",
       "end": "2027-01-14",
       "priceUsd": 422,
-      "priceTwd": 13934,
+      "priceTwd": 13942,
       "airline": "星宇航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:12.452Z",
+      "captured": "2026-12-24T00:41:29.788Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -606,10 +606,10 @@
       "days": 5,
       "start": "2027-01-10",
       "end": "2027-01-14",
-      "priceUsd": 415,
-      "priceTwd": 13688,
-      "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "priceUsd": 448,
+      "priceTwd": 14791,
+      "airline": "長榮航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -620,7 +620,7 @@
       "priceUsd": 385,
       "priceTwd": 12721,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -631,7 +631,7 @@
       "priceUsd": 391,
       "priceTwd": 12911,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -642,7 +642,7 @@
       "priceUsd": 420,
       "priceTwd": 13860,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -653,7 +653,7 @@
       "priceUsd": 339,
       "priceTwd": 11202,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -664,7 +664,7 @@
       "priceUsd": 495,
       "priceTwd": 16329,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -675,7 +675,7 @@
       "priceUsd": 472,
       "priceTwd": 15569,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -686,7 +686,7 @@
       "priceUsd": 397,
       "priceTwd": 13101,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -697,7 +697,7 @@
       "priceUsd": 403,
       "priceTwd": 13291,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:14.957Z",
+      "captured": "2026-12-24T00:41:32.663Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -705,10 +705,10 @@
       "days": 5,
       "start": "2027-01-10",
       "end": "2027-01-14",
-      "priceUsd": 335,
-      "priceTwd": 11053,
-      "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:16.558Z",
+      "priceUsd": 488,
+      "priceTwd": 16113,
+      "airline": "長榮航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:41:39.151Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -719,7 +719,7 @@
       "priceUsd": 351,
       "priceTwd": 11582,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:37:16.558Z",
+      "captured": "2026-12-24T00:41:39.151Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -728,9 +728,9 @@
       "start": "2027-01-10",
       "end": "2027-01-14",
       "priceUsd": 342,
-      "priceTwd": 11306,
+      "priceTwd": 11308,
       "airline": "釜山航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:19.174Z",
+      "captured": "2026-12-24T00:41:40.952Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -741,7 +741,7 @@
       "priceUsd": 333,
       "priceTwd": 11012,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:37:19.174Z",
+      "captured": "2026-12-24T00:41:40.952Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -750,9 +750,9 @@
       "start": "2027-01-10",
       "end": "2027-01-14",
       "priceUsd": 337,
-      "priceTwd": 11122,
+      "priceTwd": 11133,
       "airline": "THAI (Google Flights即時)",
-      "captured": "2026-12-22T16:37:23.884Z",
+      "captured": "2026-12-24T00:41:45.515Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -763,7 +763,7 @@
       "priceUsd": 316,
       "priceTwd": 10443,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:37:23.884Z",
+      "captured": "2026-12-24T00:41:45.515Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -774,7 +774,7 @@
       "priceUsd": 305,
       "priceTwd": 10063,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:37:23.884Z",
+      "captured": "2026-12-24T00:41:45.515Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -785,7 +785,7 @@
       "priceUsd": 282,
       "priceTwd": 9304,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:37:23.884Z",
+      "captured": "2026-12-24T00:41:45.515Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -793,10 +793,10 @@
       "days": 5,
       "start": "2027-01-10",
       "end": "2027-01-14",
-      "priceUsd": 327,
-      "priceTwd": 10793,
-      "airline": "越捷航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "priceUsd": 454,
+      "priceTwd": 14982,
+      "airline": "國泰航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -807,7 +807,7 @@
       "priceUsd": 328,
       "priceTwd": 10823,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -818,7 +818,7 @@
       "priceUsd": 368,
       "priceTwd": 12151,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -829,7 +829,7 @@
       "priceUsd": 247,
       "priceTwd": 8164,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -840,7 +840,7 @@
       "priceUsd": 328,
       "priceTwd": 10823,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -851,7 +851,7 @@
       "priceUsd": 339,
       "priceTwd": 11202,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -862,7 +862,7 @@
       "priceUsd": 333,
       "priceTwd": 11012,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -873,7 +873,7 @@
       "priceUsd": 270,
       "priceTwd": 8924,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -884,7 +884,7 @@
       "priceUsd": 356,
       "priceTwd": 11771,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -895,7 +895,7 @@
       "priceUsd": 305,
       "priceTwd": 10063,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -906,7 +906,7 @@
       "priceUsd": 282,
       "priceTwd": 9304,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -917,7 +917,7 @@
       "priceUsd": 374,
       "priceTwd": 12342,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:37:30.500Z",
+      "captured": "2026-12-24T00:41:47.062Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-01-10&rdate=2027-01-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -925,10 +925,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 162,
-      "priceTwd": 5335,
+      "priceUsd": 171,
+      "priceTwd": 5635,
       "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:32.972Z",
+      "captured": "2026-12-24T00:41:51.697Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -939,7 +939,7 @@
       "priceUsd": 263,
       "priceTwd": 8668,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:37:32.973Z",
+      "captured": "2026-12-24T00:41:51.697Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -950,7 +950,7 @@
       "priceUsd": 421,
       "priceTwd": 13896,
       "airline": "捷星日本航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:34.818Z",
+      "captured": "2026-12-24T00:41:58.924Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -958,10 +958,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 401,
-      "priceTwd": 13254,
+      "priceUsd": 357,
+      "priceTwd": 11778,
       "airline": "樂桃航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:36.688Z",
+      "captured": "2026-12-24T00:42:00.631Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -969,10 +969,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 225,
-      "priceTwd": 7419,
+      "priceUsd": 224,
+      "priceTwd": 7410,
       "airline": "捷星日本航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:38.523Z",
+      "captured": "2026-12-24T00:42:08.336Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -980,10 +980,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 599,
-      "priceTwd": 19794,
+      "priceUsd": 600,
+      "priceTwd": 19802,
       "airline": "星宇航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:41.174Z",
+      "captured": "2026-12-24T00:42:11.704Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -991,10 +991,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 433,
-      "priceTwd": 14288,
+      "priceUsd": 432,
+      "priceTwd": 14261,
       "airline": "台灣虎航 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.513Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1005,7 +1005,7 @@
       "priceUsd": 419,
       "priceTwd": 13828,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1016,7 +1016,7 @@
       "priceUsd": 425,
       "priceTwd": 14034,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1027,7 +1027,7 @@
       "priceUsd": 456,
       "priceTwd": 15065,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1038,7 +1038,7 @@
       "priceUsd": 369,
       "priceTwd": 12176,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1049,7 +1049,7 @@
       "priceUsd": 538,
       "priceTwd": 17749,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1060,7 +1060,7 @@
       "priceUsd": 513,
       "priceTwd": 16923,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1071,7 +1071,7 @@
       "priceUsd": 431,
       "priceTwd": 14240,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1082,7 +1082,7 @@
       "priceUsd": 437,
       "priceTwd": 14446,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:37:45.354Z",
+      "captured": "2026-12-24T00:42:22.514Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1090,10 +1090,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 451,
-      "priceTwd": 14907,
-      "airline": "中華航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:47.630Z",
+      "priceUsd": 379,
+      "priceTwd": 12513,
+      "airline": "長榮航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:42:24.987Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1104,7 +1104,7 @@
       "priceUsd": 381,
       "priceTwd": 12589,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:37:47.630Z",
+      "captured": "2026-12-24T00:42:24.987Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1113,9 +1113,9 @@
       "start": "2027-02-10",
       "end": "2027-02-14",
       "priceUsd": 484,
-      "priceTwd": 15991,
-      "airline": "釜山航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:50.705Z",
+      "priceTwd": 15996,
+      "airline": "香港快運航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:42:34.027Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1126,7 +1126,7 @@
       "priceUsd": 363,
       "priceTwd": 11970,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:37:50.705Z",
+      "captured": "2026-12-24T00:42:34.027Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1134,10 +1134,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 398,
-      "priceTwd": 13157,
+      "priceUsd": 416,
+      "priceTwd": 13750,
       "airline": "越南航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:37:57.657Z",
+      "captured": "2026-12-24T00:42:36.856Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1148,7 +1148,7 @@
       "priceUsd": 344,
       "priceTwd": 11351,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:37:57.657Z",
+      "captured": "2026-12-24T00:42:36.856Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1159,7 +1159,7 @@
       "priceUsd": 331,
       "priceTwd": 10938,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:37:57.657Z",
+      "captured": "2026-12-24T00:42:36.856Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1170,7 +1170,7 @@
       "priceUsd": 306,
       "priceTwd": 10113,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:37:57.657Z",
+      "captured": "2026-12-24T00:42:36.856Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1178,10 +1178,10 @@
       "days": 5,
       "start": "2027-02-10",
       "end": "2027-02-14",
-      "priceUsd": 441,
-      "priceTwd": 14567,
+      "priceUsd": 431,
+      "priceTwd": 14232,
       "airline": "台灣虎航 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1192,7 +1192,7 @@
       "priceUsd": 356,
       "priceTwd": 11764,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1203,7 +1203,7 @@
       "priceUsd": 400,
       "priceTwd": 13208,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1214,7 +1214,7 @@
       "priceUsd": 269,
       "priceTwd": 8874,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1225,7 +1225,7 @@
       "priceUsd": 356,
       "priceTwd": 11764,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1236,7 +1236,7 @@
       "priceUsd": 369,
       "priceTwd": 12176,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1247,7 +1247,7 @@
       "priceUsd": 363,
       "priceTwd": 11970,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1258,7 +1258,7 @@
       "priceUsd": 294,
       "priceTwd": 9700,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1269,7 +1269,7 @@
       "priceUsd": 387,
       "priceTwd": 12795,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1280,7 +1280,7 @@
       "priceUsd": 331,
       "priceTwd": 10938,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1291,7 +1291,7 @@
       "priceUsd": 306,
       "priceTwd": 10113,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1302,7 +1302,7 @@
       "priceUsd": 406,
       "priceTwd": 13415,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:04.173Z",
+      "captured": "2026-12-24T00:42:39.366Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-02-10&rdate=2027-02-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1311,9 +1311,9 @@
       "start": "2027-03-10",
       "end": "2027-03-14",
       "priceUsd": 134,
-      "priceTwd": 4425,
+      "priceTwd": 4421,
       "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:05.901Z",
+      "captured": "2026-12-24T00:42:42.816Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1324,7 +1324,7 @@
       "priceUsd": 221,
       "priceTwd": 7281,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:05.902Z",
+      "captured": "2026-12-24T00:42:42.816Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1332,10 +1332,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 296,
-      "priceTwd": 9759,
+      "priceUsd": 304,
+      "priceTwd": 10049,
       "airline": "捷星日本航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:08.528Z",
+      "captured": "2026-12-24T00:42:46.395Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1343,10 +1343,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 346,
-      "priceTwd": 11427,
+      "priceUsd": 331,
+      "priceTwd": 10944,
       "airline": "樂桃航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:10.537Z",
+      "captured": "2026-12-24T00:42:55.036Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1355,9 +1355,9 @@
       "start": "2027-03-10",
       "end": "2027-03-14",
       "priceUsd": 252,
-      "priceTwd": 8319,
+      "priceTwd": 8308,
       "airline": "捷星日本航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:12.592Z",
+      "captured": "2026-12-24T00:42:56.669Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1365,10 +1365,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 577,
-      "priceTwd": 19065,
+      "priceUsd": 578,
+      "priceTwd": 19073,
       "airline": "星宇航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:15.242Z",
+      "captured": "2026-12-24T00:42:59.617Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1376,10 +1376,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 366,
-      "priceTwd": 12082,
+      "priceUsd": 365,
+      "priceTwd": 12068,
       "airline": "台灣虎航 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.450Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1390,7 +1390,7 @@
       "priceUsd": 352,
       "priceTwd": 11615,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1401,7 +1401,7 @@
       "priceUsd": 357,
       "priceTwd": 11788,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1412,7 +1412,7 @@
       "priceUsd": 383,
       "priceTwd": 12655,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1423,7 +1423,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1434,7 +1434,7 @@
       "priceUsd": 452,
       "priceTwd": 14909,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1445,7 +1445,7 @@
       "priceUsd": 430,
       "priceTwd": 14215,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1456,7 +1456,7 @@
       "priceUsd": 362,
       "priceTwd": 11962,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1467,7 +1467,7 @@
       "priceUsd": 368,
       "priceTwd": 12135,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:17.032Z",
+      "captured": "2026-12-24T00:43:04.451Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1478,7 +1478,7 @@
       "priceUsd": 313,
       "priceTwd": 10345,
       "airline": "泰赫航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:19.092Z",
+      "captured": "2026-12-24T00:43:07.865Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1489,7 +1489,7 @@
       "priceUsd": 320,
       "priceTwd": 10575,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:19.092Z",
+      "captured": "2026-12-24T00:43:07.865Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1500,7 +1500,7 @@
       "priceUsd": 303,
       "priceTwd": 9994,
       "airline": "香港快運航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:21.283Z",
+      "captured": "2026-12-24T00:43:10.452Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1511,7 +1511,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:21.283Z",
+      "captured": "2026-12-24T00:43:10.452Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1519,10 +1519,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 347,
-      "priceTwd": 11442,
-      "airline": "THAI (Google Flights即時)",
-      "captured": "2026-12-22T16:38:24.625Z",
+      "priceUsd": 275,
+      "priceTwd": 9097,
+      "airline": "越南航空 (Google Flights即時)",
+      "captured": "2026-12-24T00:43:14.129Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1533,7 +1533,7 @@
       "priceUsd": 289,
       "priceTwd": 9535,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:24.625Z",
+      "captured": "2026-12-24T00:43:14.129Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1544,7 +1544,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:24.625Z",
+      "captured": "2026-12-24T00:43:14.129Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1555,7 +1555,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:24.625Z",
+      "captured": "2026-12-24T00:43:14.129Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1563,10 +1563,10 @@
       "days": 5,
       "start": "2027-03-10",
       "end": "2027-03-14",
-      "priceUsd": 331,
-      "priceTwd": 10924,
-      "airline": "越南航空 (Google Flights即時)",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "priceUsd": 337,
+      "priceTwd": 11134,
+      "airline": "台灣虎航 (Google Flights即時)",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1577,7 +1577,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1588,7 +1588,7 @@
       "priceUsd": 336,
       "priceTwd": 11094,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1599,7 +1599,7 @@
       "priceUsd": 226,
       "priceTwd": 7454,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1610,7 +1610,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1621,7 +1621,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1632,7 +1632,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1643,7 +1643,7 @@
       "priceUsd": 247,
       "priceTwd": 8148,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1654,7 +1654,7 @@
       "priceUsd": 325,
       "priceTwd": 10748,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1665,7 +1665,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1676,7 +1676,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1687,7 +1687,7 @@
       "priceUsd": 341,
       "priceTwd": 11269,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-03-10&rdate=2027-03-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1698,7 +1698,7 @@
       "priceUsd": 253,
       "priceTwd": 8355,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1709,7 +1709,7 @@
       "priceUsd": 231,
       "priceTwd": 7627,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1720,7 +1720,7 @@
       "priceUsd": 374,
       "priceTwd": 12350,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1731,7 +1731,7 @@
       "priceUsd": 385,
       "priceTwd": 12713,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1742,7 +1742,7 @@
       "priceUsd": 341,
       "priceTwd": 11260,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1753,7 +1753,7 @@
       "priceUsd": 396,
       "priceTwd": 13076,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1764,7 +1764,7 @@
       "priceUsd": 379,
       "priceTwd": 12531,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1775,7 +1775,7 @@
       "priceUsd": 369,
       "priceTwd": 12168,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1786,7 +1786,7 @@
       "priceUsd": 374,
       "priceTwd": 12350,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1797,7 +1797,7 @@
       "priceUsd": 401,
       "priceTwd": 13257,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1808,7 +1808,7 @@
       "priceUsd": 325,
       "priceTwd": 10715,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1819,7 +1819,7 @@
       "priceUsd": 473,
       "priceTwd": 15619,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1830,7 +1830,7 @@
       "priceUsd": 451,
       "priceTwd": 14892,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1841,7 +1841,7 @@
       "priceUsd": 379,
       "priceTwd": 12531,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1852,7 +1852,7 @@
       "priceUsd": 385,
       "priceTwd": 12713,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1863,7 +1863,7 @@
       "priceUsd": 325,
       "priceTwd": 10715,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1874,7 +1874,7 @@
       "priceUsd": 335,
       "priceTwd": 11078,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1885,7 +1885,7 @@
       "priceUsd": 308,
       "priceTwd": 10171,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1896,7 +1896,7 @@
       "priceUsd": 319,
       "priceTwd": 10534,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1907,7 +1907,7 @@
       "priceUsd": 367,
       "priceTwd": 12132,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1918,7 +1918,7 @@
       "priceUsd": 303,
       "priceTwd": 9989,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1929,7 +1929,7 @@
       "priceUsd": 291,
       "priceTwd": 9625,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1940,7 +1940,7 @@
       "priceUsd": 270,
       "priceTwd": 8899,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1951,7 +1951,7 @@
       "priceUsd": 286,
       "priceTwd": 9444,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1962,7 +1962,7 @@
       "priceUsd": 314,
       "priceTwd": 10352,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1973,7 +1973,7 @@
       "priceUsd": 352,
       "priceTwd": 11623,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1984,7 +1984,7 @@
       "priceUsd": 236,
       "priceTwd": 7809,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -1995,7 +1995,7 @@
       "priceUsd": 314,
       "priceTwd": 10352,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2006,7 +2006,7 @@
       "priceUsd": 325,
       "priceTwd": 10715,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2017,7 +2017,7 @@
       "priceUsd": 319,
       "priceTwd": 10534,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2028,7 +2028,7 @@
       "priceUsd": 259,
       "priceTwd": 8536,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2039,7 +2039,7 @@
       "priceUsd": 341,
       "priceTwd": 11260,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2050,7 +2050,7 @@
       "priceUsd": 291,
       "priceTwd": 9625,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2061,7 +2061,7 @@
       "priceUsd": 270,
       "priceTwd": 8899,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2072,7 +2072,7 @@
       "priceUsd": 358,
       "priceTwd": 11805,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-04-10&rdate=2027-04-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2083,7 +2083,7 @@
       "priceUsd": 219,
       "priceTwd": 7215,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2094,7 +2094,7 @@
       "priceUsd": 199,
       "priceTwd": 6587,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2105,7 +2105,7 @@
       "priceUsd": 323,
       "priceTwd": 10666,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2116,7 +2116,7 @@
       "priceUsd": 332,
       "priceTwd": 10979,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2127,7 +2127,7 @@
       "priceUsd": 294,
       "priceTwd": 9724,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2138,7 +2138,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2149,7 +2149,7 @@
       "priceUsd": 328,
       "priceTwd": 10822,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2160,7 +2160,7 @@
       "priceUsd": 318,
       "priceTwd": 10509,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2171,7 +2171,7 @@
       "priceUsd": 323,
       "priceTwd": 10666,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2182,7 +2182,7 @@
       "priceUsd": 347,
       "priceTwd": 11449,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2193,7 +2193,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2204,7 +2204,7 @@
       "priceUsd": 409,
       "priceTwd": 13489,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2215,7 +2215,7 @@
       "priceUsd": 389,
       "priceTwd": 12861,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2226,7 +2226,7 @@
       "priceUsd": 328,
       "priceTwd": 10822,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2237,7 +2237,7 @@
       "priceUsd": 332,
       "priceTwd": 10979,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2248,7 +2248,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2259,7 +2259,7 @@
       "priceUsd": 290,
       "priceTwd": 9567,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2270,7 +2270,7 @@
       "priceUsd": 266,
       "priceTwd": 8784,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2281,7 +2281,7 @@
       "priceUsd": 275,
       "priceTwd": 9097,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2292,7 +2292,7 @@
       "priceUsd": 317,
       "priceTwd": 10478,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2303,7 +2303,7 @@
       "priceUsd": 261,
       "priceTwd": 8627,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2314,7 +2314,7 @@
       "priceUsd": 252,
       "priceTwd": 8313,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2325,7 +2325,7 @@
       "priceUsd": 233,
       "priceTwd": 7686,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2336,7 +2336,7 @@
       "priceUsd": 247,
       "priceTwd": 8156,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2347,7 +2347,7 @@
       "priceUsd": 271,
       "priceTwd": 8940,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2358,7 +2358,7 @@
       "priceUsd": 304,
       "priceTwd": 10038,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2369,7 +2369,7 @@
       "priceUsd": 204,
       "priceTwd": 6744,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2380,7 +2380,7 @@
       "priceUsd": 271,
       "priceTwd": 8940,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2391,7 +2391,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2402,7 +2402,7 @@
       "priceUsd": 275,
       "priceTwd": 9097,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2413,7 +2413,7 @@
       "priceUsd": 223,
       "priceTwd": 7372,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2424,7 +2424,7 @@
       "priceUsd": 294,
       "priceTwd": 9724,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2435,7 +2435,7 @@
       "priceUsd": 252,
       "priceTwd": 8313,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2446,7 +2446,7 @@
       "priceUsd": 233,
       "priceTwd": 7686,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2457,7 +2457,7 @@
       "priceUsd": 309,
       "priceTwd": 10195,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-05-10&rdate=2027-05-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2468,7 +2468,7 @@
       "priceUsd": 242,
       "priceTwd": 7975,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2479,7 +2479,7 @@
       "priceUsd": 221,
       "priceTwd": 7281,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2490,7 +2490,7 @@
       "priceUsd": 357,
       "priceTwd": 11788,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2501,7 +2501,7 @@
       "priceUsd": 368,
       "priceTwd": 12135,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2512,7 +2512,7 @@
       "priceUsd": 325,
       "priceTwd": 10748,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2523,7 +2523,7 @@
       "priceUsd": 378,
       "priceTwd": 12481,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2534,7 +2534,7 @@
       "priceUsd": 362,
       "priceTwd": 11962,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2545,7 +2545,7 @@
       "priceUsd": 352,
       "priceTwd": 11615,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2556,7 +2556,7 @@
       "priceUsd": 357,
       "priceTwd": 11788,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2567,7 +2567,7 @@
       "priceUsd": 383,
       "priceTwd": 12655,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2578,7 +2578,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2589,7 +2589,7 @@
       "priceUsd": 452,
       "priceTwd": 14909,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2600,7 +2600,7 @@
       "priceUsd": 430,
       "priceTwd": 14215,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2611,7 +2611,7 @@
       "priceUsd": 362,
       "priceTwd": 11962,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2622,7 +2622,7 @@
       "priceUsd": 368,
       "priceTwd": 12135,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2633,7 +2633,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2644,7 +2644,7 @@
       "priceUsd": 320,
       "priceTwd": 10575,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2655,7 +2655,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2666,7 +2666,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2677,7 +2677,7 @@
       "priceUsd": 351,
       "priceTwd": 11580,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2688,7 +2688,7 @@
       "priceUsd": 289,
       "priceTwd": 9535,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2699,7 +2699,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2710,7 +2710,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2721,7 +2721,7 @@
       "priceUsd": 273,
       "priceTwd": 9014,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2732,7 +2732,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2743,7 +2743,7 @@
       "priceUsd": 336,
       "priceTwd": 11094,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2754,7 +2754,7 @@
       "priceUsd": 226,
       "priceTwd": 7454,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2765,7 +2765,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2776,7 +2776,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2787,7 +2787,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2798,7 +2798,7 @@
       "priceUsd": 247,
       "priceTwd": 8148,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2809,7 +2809,7 @@
       "priceUsd": 325,
       "priceTwd": 10748,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2820,7 +2820,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2831,7 +2831,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2842,7 +2842,7 @@
       "priceUsd": 341,
       "priceTwd": 11269,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-06-10&rdate=2027-06-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2853,7 +2853,7 @@
       "priceUsd": 276,
       "priceTwd": 9114,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2864,7 +2864,7 @@
       "priceUsd": 252,
       "priceTwd": 8321,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2875,7 +2875,7 @@
       "priceUsd": 408,
       "priceTwd": 13472,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2886,7 +2886,7 @@
       "priceUsd": 420,
       "priceTwd": 13868,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2897,7 +2897,7 @@
       "priceUsd": 372,
       "priceTwd": 12283,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2908,7 +2908,7 @@
       "priceUsd": 432,
       "priceTwd": 14264,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2919,7 +2919,7 @@
       "priceUsd": 414,
       "priceTwd": 13670,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2930,7 +2930,7 @@
       "priceUsd": 402,
       "priceTwd": 13274,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2941,7 +2941,7 @@
       "priceUsd": 408,
       "priceTwd": 13472,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2952,7 +2952,7 @@
       "priceUsd": 438,
       "priceTwd": 14462,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2963,7 +2963,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2974,7 +2974,7 @@
       "priceUsd": 516,
       "priceTwd": 17039,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2985,7 +2985,7 @@
       "priceUsd": 492,
       "priceTwd": 16246,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -2996,7 +2996,7 @@
       "priceUsd": 414,
       "priceTwd": 13670,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3007,7 +3007,7 @@
       "priceUsd": 420,
       "priceTwd": 13868,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3018,7 +3018,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3029,7 +3029,7 @@
       "priceUsd": 366,
       "priceTwd": 12085,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3040,7 +3040,7 @@
       "priceUsd": 336,
       "priceTwd": 11095,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3051,7 +3051,7 @@
       "priceUsd": 348,
       "priceTwd": 11491,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3062,7 +3062,7 @@
       "priceUsd": 401,
       "priceTwd": 13235,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3073,7 +3073,7 @@
       "priceUsd": 330,
       "priceTwd": 10897,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3084,7 +3084,7 @@
       "priceUsd": 318,
       "priceTwd": 10500,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3095,7 +3095,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3106,7 +3106,7 @@
       "priceUsd": 312,
       "priceTwd": 10302,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3117,7 +3117,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3128,7 +3128,7 @@
       "priceUsd": 384,
       "priceTwd": 12679,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3139,7 +3139,7 @@
       "priceUsd": 258,
       "priceTwd": 8519,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3150,7 +3150,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3161,7 +3161,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3172,7 +3172,7 @@
       "priceUsd": 348,
       "priceTwd": 11491,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3183,7 +3183,7 @@
       "priceUsd": 282,
       "priceTwd": 9312,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3194,7 +3194,7 @@
       "priceUsd": 372,
       "priceTwd": 12283,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3205,7 +3205,7 @@
       "priceUsd": 318,
       "priceTwd": 10500,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3216,7 +3216,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3227,7 +3227,7 @@
       "priceUsd": 390,
       "priceTwd": 12878,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-07-10&rdate=2027-07-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3238,7 +3238,7 @@
       "priceUsd": 276,
       "priceTwd": 9114,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3249,7 +3249,7 @@
       "priceUsd": 252,
       "priceTwd": 8321,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3260,7 +3260,7 @@
       "priceUsd": 408,
       "priceTwd": 13472,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3271,7 +3271,7 @@
       "priceUsd": 420,
       "priceTwd": 13868,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3282,7 +3282,7 @@
       "priceUsd": 372,
       "priceTwd": 12283,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3293,7 +3293,7 @@
       "priceUsd": 432,
       "priceTwd": 14264,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3304,7 +3304,7 @@
       "priceUsd": 414,
       "priceTwd": 13670,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3315,7 +3315,7 @@
       "priceUsd": 402,
       "priceTwd": 13274,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3326,7 +3326,7 @@
       "priceUsd": 408,
       "priceTwd": 13472,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3337,7 +3337,7 @@
       "priceUsd": 438,
       "priceTwd": 14462,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3348,7 +3348,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3359,7 +3359,7 @@
       "priceUsd": 516,
       "priceTwd": 17039,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3370,7 +3370,7 @@
       "priceUsd": 492,
       "priceTwd": 16246,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3381,7 +3381,7 @@
       "priceUsd": 414,
       "priceTwd": 13670,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3392,7 +3392,7 @@
       "priceUsd": 420,
       "priceTwd": 13868,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3403,7 +3403,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3414,7 +3414,7 @@
       "priceUsd": 366,
       "priceTwd": 12085,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3425,7 +3425,7 @@
       "priceUsd": 336,
       "priceTwd": 11095,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3436,7 +3436,7 @@
       "priceUsd": 348,
       "priceTwd": 11491,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3447,7 +3447,7 @@
       "priceUsd": 401,
       "priceTwd": 13235,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3458,7 +3458,7 @@
       "priceUsd": 330,
       "priceTwd": 10897,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3469,7 +3469,7 @@
       "priceUsd": 318,
       "priceTwd": 10500,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3480,7 +3480,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3491,7 +3491,7 @@
       "priceUsd": 312,
       "priceTwd": 10302,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3502,7 +3502,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3513,7 +3513,7 @@
       "priceUsd": 384,
       "priceTwd": 12679,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3524,7 +3524,7 @@
       "priceUsd": 258,
       "priceTwd": 8519,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3535,7 +3535,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3546,7 +3546,7 @@
       "priceUsd": 354,
       "priceTwd": 11689,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3557,7 +3557,7 @@
       "priceUsd": 348,
       "priceTwd": 11491,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3568,7 +3568,7 @@
       "priceUsd": 282,
       "priceTwd": 9312,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3579,7 +3579,7 @@
       "priceUsd": 372,
       "priceTwd": 12283,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3590,7 +3590,7 @@
       "priceUsd": 318,
       "priceTwd": 10500,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3601,7 +3601,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3612,7 +3612,7 @@
       "priceUsd": 390,
       "priceTwd": 12878,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-08-10&rdate=2027-08-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3623,7 +3623,7 @@
       "priceUsd": 212,
       "priceTwd": 6987,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3634,7 +3634,7 @@
       "priceUsd": 193,
       "priceTwd": 6379,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3645,7 +3645,7 @@
       "priceUsd": 313,
       "priceTwd": 10329,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3656,7 +3656,7 @@
       "priceUsd": 322,
       "priceTwd": 10632,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3667,7 +3667,7 @@
       "priceUsd": 285,
       "priceTwd": 9417,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3678,7 +3678,7 @@
       "priceUsd": 331,
       "priceTwd": 10936,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3689,7 +3689,7 @@
       "priceUsd": 317,
       "priceTwd": 10481,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3700,7 +3700,7 @@
       "priceUsd": 308,
       "priceTwd": 10177,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3711,7 +3711,7 @@
       "priceUsd": 313,
       "priceTwd": 10329,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3722,7 +3722,7 @@
       "priceUsd": 336,
       "priceTwd": 11088,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3733,7 +3733,7 @@
       "priceUsd": 271,
       "priceTwd": 8962,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3744,7 +3744,7 @@
       "priceUsd": 396,
       "priceTwd": 13063,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3755,7 +3755,7 @@
       "priceUsd": 377,
       "priceTwd": 12455,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3766,7 +3766,7 @@
       "priceUsd": 317,
       "priceTwd": 10481,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3777,7 +3777,7 @@
       "priceUsd": 322,
       "priceTwd": 10632,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3788,7 +3788,7 @@
       "priceUsd": 271,
       "priceTwd": 8962,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3799,7 +3799,7 @@
       "priceUsd": 281,
       "priceTwd": 9265,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3810,7 +3810,7 @@
       "priceUsd": 258,
       "priceTwd": 8506,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3821,7 +3821,7 @@
       "priceUsd": 267,
       "priceTwd": 8810,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3832,7 +3832,7 @@
       "priceUsd": 307,
       "priceTwd": 10147,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3843,7 +3843,7 @@
       "priceUsd": 253,
       "priceTwd": 8355,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3854,7 +3854,7 @@
       "priceUsd": 244,
       "priceTwd": 8050,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3865,7 +3865,7 @@
       "priceUsd": 225,
       "priceTwd": 7443,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3876,7 +3876,7 @@
       "priceUsd": 239,
       "priceTwd": 7898,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3887,7 +3887,7 @@
       "priceUsd": 262,
       "priceTwd": 8658,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3898,7 +3898,7 @@
       "priceUsd": 294,
       "priceTwd": 9721,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3909,7 +3909,7 @@
       "priceUsd": 198,
       "priceTwd": 6531,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3920,7 +3920,7 @@
       "priceUsd": 262,
       "priceTwd": 8658,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3931,7 +3931,7 @@
       "priceUsd": 271,
       "priceTwd": 8962,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3942,7 +3942,7 @@
       "priceUsd": 267,
       "priceTwd": 8810,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3953,7 +3953,7 @@
       "priceUsd": 216,
       "priceTwd": 7139,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3964,7 +3964,7 @@
       "priceUsd": 285,
       "priceTwd": 9417,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3975,7 +3975,7 @@
       "priceUsd": 244,
       "priceTwd": 8050,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3986,7 +3986,7 @@
       "priceUsd": 225,
       "priceTwd": 7443,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -3997,7 +3997,7 @@
       "priceUsd": 299,
       "priceTwd": 9873,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-09-10&rdate=2027-09-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4008,7 +4008,7 @@
       "priceUsd": 242,
       "priceTwd": 7975,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4019,7 +4019,7 @@
       "priceUsd": 221,
       "priceTwd": 7281,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4030,7 +4030,7 @@
       "priceUsd": 357,
       "priceTwd": 11788,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4041,7 +4041,7 @@
       "priceUsd": 368,
       "priceTwd": 12135,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4052,7 +4052,7 @@
       "priceUsd": 325,
       "priceTwd": 10748,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4063,7 +4063,7 @@
       "priceUsd": 378,
       "priceTwd": 12481,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4074,7 +4074,7 @@
       "priceUsd": 362,
       "priceTwd": 11962,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4085,7 +4085,7 @@
       "priceUsd": 352,
       "priceTwd": 11615,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4096,7 +4096,7 @@
       "priceUsd": 357,
       "priceTwd": 11788,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4107,7 +4107,7 @@
       "priceUsd": 383,
       "priceTwd": 12655,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4118,7 +4118,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4129,7 +4129,7 @@
       "priceUsd": 452,
       "priceTwd": 14909,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.879Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4140,7 +4140,7 @@
       "priceUsd": 430,
       "priceTwd": 14215,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4151,7 +4151,7 @@
       "priceUsd": 362,
       "priceTwd": 11962,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4162,7 +4162,7 @@
       "priceUsd": 368,
       "priceTwd": 12135,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4173,7 +4173,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4184,7 +4184,7 @@
       "priceUsd": 320,
       "priceTwd": 10575,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4195,7 +4195,7 @@
       "priceUsd": 294,
       "priceTwd": 9708,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4206,7 +4206,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4217,7 +4217,7 @@
       "priceUsd": 351,
       "priceTwd": 11580,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4228,7 +4228,7 @@
       "priceUsd": 289,
       "priceTwd": 9535,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4239,7 +4239,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4250,7 +4250,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4261,7 +4261,7 @@
       "priceUsd": 273,
       "priceTwd": 9014,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4272,7 +4272,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4283,7 +4283,7 @@
       "priceUsd": 336,
       "priceTwd": 11094,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4294,7 +4294,7 @@
       "priceUsd": 226,
       "priceTwd": 7454,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4305,7 +4305,7 @@
       "priceUsd": 299,
       "priceTwd": 9882,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4316,7 +4316,7 @@
       "priceUsd": 310,
       "priceTwd": 10228,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4327,7 +4327,7 @@
       "priceUsd": 305,
       "priceTwd": 10055,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4338,7 +4338,7 @@
       "priceUsd": 247,
       "priceTwd": 8148,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4349,7 +4349,7 @@
       "priceUsd": 325,
       "priceTwd": 10748,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4360,7 +4360,7 @@
       "priceUsd": 278,
       "priceTwd": 9188,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4371,7 +4371,7 @@
       "priceUsd": 257,
       "priceTwd": 8495,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4382,7 +4382,7 @@
       "priceUsd": 341,
       "priceTwd": 11269,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-10-10&rdate=2027-10-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4393,7 +4393,7 @@
       "priceUsd": 219,
       "priceTwd": 7215,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4404,7 +4404,7 @@
       "priceUsd": 199,
       "priceTwd": 6587,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4415,7 +4415,7 @@
       "priceUsd": 323,
       "priceTwd": 10666,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4426,7 +4426,7 @@
       "priceUsd": 332,
       "priceTwd": 10979,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4437,7 +4437,7 @@
       "priceUsd": 294,
       "priceTwd": 9724,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4448,7 +4448,7 @@
       "priceUsd": 342,
       "priceTwd": 11293,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4459,7 +4459,7 @@
       "priceUsd": 328,
       "priceTwd": 10822,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4470,7 +4470,7 @@
       "priceUsd": 318,
       "priceTwd": 10509,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4481,7 +4481,7 @@
       "priceUsd": 323,
       "priceTwd": 10666,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4492,7 +4492,7 @@
       "priceUsd": 347,
       "priceTwd": 11449,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4503,7 +4503,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4514,7 +4514,7 @@
       "priceUsd": 409,
       "priceTwd": 13489,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4525,7 +4525,7 @@
       "priceUsd": 389,
       "priceTwd": 12861,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4536,7 +4536,7 @@
       "priceUsd": 328,
       "priceTwd": 10822,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4547,7 +4547,7 @@
       "priceUsd": 332,
       "priceTwd": 10979,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4558,7 +4558,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4569,7 +4569,7 @@
       "priceUsd": 290,
       "priceTwd": 9567,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4580,7 +4580,7 @@
       "priceUsd": 266,
       "priceTwd": 8784,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4591,7 +4591,7 @@
       "priceUsd": 275,
       "priceTwd": 9097,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4602,7 +4602,7 @@
       "priceUsd": 317,
       "priceTwd": 10478,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4613,7 +4613,7 @@
       "priceUsd": 261,
       "priceTwd": 8627,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4624,7 +4624,7 @@
       "priceUsd": 252,
       "priceTwd": 8313,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4635,7 +4635,7 @@
       "priceUsd": 233,
       "priceTwd": 7686,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4646,7 +4646,7 @@
       "priceUsd": 247,
       "priceTwd": 8156,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4657,7 +4657,7 @@
       "priceUsd": 271,
       "priceTwd": 8940,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4668,7 +4668,7 @@
       "priceUsd": 304,
       "priceTwd": 10038,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4679,7 +4679,7 @@
       "priceUsd": 204,
       "priceTwd": 6744,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4690,7 +4690,7 @@
       "priceUsd": 271,
       "priceTwd": 8940,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4701,7 +4701,7 @@
       "priceUsd": 280,
       "priceTwd": 9254,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4712,7 +4712,7 @@
       "priceUsd": 275,
       "priceTwd": 9097,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4723,7 +4723,7 @@
       "priceUsd": 223,
       "priceTwd": 7372,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4734,7 +4734,7 @@
       "priceUsd": 294,
       "priceTwd": 9724,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.171Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4745,7 +4745,7 @@
       "priceUsd": 252,
       "priceTwd": 8313,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4756,7 +4756,7 @@
       "priceUsd": 233,
       "priceTwd": 7686,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4767,7 +4767,7 @@
       "priceUsd": 309,
       "priceTwd": 10195,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-11-10&rdate=2027-11-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4778,7 +4778,7 @@
       "priceUsd": 258,
       "priceTwd": 8506,
       "airline": "香港快運航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HKG&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4789,7 +4789,7 @@
       "priceUsd": 235,
       "priceTwd": 7766,
       "airline": "澳門航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MFM&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4800,7 +4800,7 @@
       "priceUsd": 381,
       "priceTwd": 12574,
       "airline": "捷星日本／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NRT&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4811,7 +4811,7 @@
       "priceUsd": 392,
       "priceTwd": 12944,
       "airline": "臺灣虎航／長榮航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KIX&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4822,7 +4822,7 @@
       "priceUsd": 347,
       "priceTwd": 11464,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKA&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4833,7 +4833,7 @@
       "priceUsd": 403,
       "priceTwd": 13313,
       "airline": "星宇航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=UKB&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4844,7 +4844,7 @@
       "priceUsd": 386,
       "priceTwd": 12759,
       "airline": "長榮航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FUK&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4855,7 +4855,7 @@
       "priceUsd": 375,
       "priceTwd": 12389,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMJ&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4866,7 +4866,7 @@
       "priceUsd": 381,
       "priceTwd": 12574,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGO&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4877,7 +4877,7 @@
       "priceUsd": 409,
       "priceTwd": 13498,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KMQ&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4888,7 +4888,7 @@
       "priceUsd": 330,
       "priceTwd": 10910,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ISG&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4899,7 +4899,7 @@
       "priceUsd": 482,
       "priceTwd": 15903,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CTS&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4910,7 +4910,7 @@
       "priceUsd": 459,
       "priceTwd": 15163,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SDJ&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4921,7 +4921,7 @@
       "priceUsd": 386,
       "priceTwd": 12759,
       "airline": "臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=OKJ&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4932,7 +4932,7 @@
       "priceUsd": 392,
       "priceTwd": 12944,
       "airline": "中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=TAK&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4943,7 +4943,7 @@
       "priceUsd": 330,
       "priceTwd": 10910,
       "airline": "長榮航空／中華航空／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=ICN&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4954,7 +4954,7 @@
       "priceUsd": 342,
       "priceTwd": 11280,
       "airline": "中華航空／臺灣虎航",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=GMP&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4965,7 +4965,7 @@
       "priceUsd": 314,
       "priceTwd": 10356,
       "airline": "釜山航空／濟州航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PUS&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4976,7 +4976,7 @@
       "priceUsd": 325,
       "priceTwd": 10725,
       "airline": "臺灣虎航／德威航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CJU&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4987,7 +4987,7 @@
       "priceUsd": 374,
       "priceTwd": 12352,
       "airline": "泰國國際航空／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=BKK&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -4998,7 +4998,7 @@
       "priceUsd": 308,
       "priceTwd": 10171,
       "airline": "泰國亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DMK&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5009,7 +5009,7 @@
       "priceUsd": 297,
       "priceTwd": 9800,
       "airline": "越南航空／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=HAN&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5020,7 +5020,7 @@
       "priceUsd": 274,
       "priceTwd": 9061,
       "airline": "越捷航空／越南航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SGN&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5031,7 +5031,7 @@
       "priceUsd": 291,
       "priceTwd": 9615,
       "airline": "臺灣虎航／越捷航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=DAD&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5042,7 +5042,7 @@
       "priceUsd": 319,
       "priceTwd": 10540,
       "airline": "亞洲航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=KUL&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5053,7 +5053,7 @@
       "priceUsd": 358,
       "priceTwd": 11834,
       "airline": "酷航／中華航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SIN&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5064,7 +5064,7 @@
       "priceUsd": 241,
       "priceTwd": 7951,
       "airline": "中華航空／宿霧太平洋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=MNL&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5075,7 +5075,7 @@
       "priceUsd": 319,
       "priceTwd": 10540,
       "airline": "長榮航空／中華航空／吉祥航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=PVG&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5086,7 +5086,7 @@
       "priceUsd": 330,
       "priceTwd": 10910,
       "airline": "中國東方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NKG&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5097,7 +5097,7 @@
       "priceUsd": 325,
       "priceTwd": 10725,
       "airline": "春秋航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=NGB&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5108,7 +5108,7 @@
       "priceUsd": 263,
       "priceTwd": 8691,
       "airline": "廈門航空／華信航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=XMN&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5119,7 +5119,7 @@
       "priceUsd": 347,
       "priceTwd": 11464,
       "airline": "中國南方航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=WUH&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5130,7 +5130,7 @@
       "priceUsd": 297,
       "priceTwd": 9800,
       "airline": "中華航空／深圳航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=SZX&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5141,7 +5141,7 @@
       "priceUsd": 274,
       "priceTwd": 9061,
       "airline": "廈門航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=FOC&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     },
     {
@@ -5152,7 +5152,7 @@
       "priceUsd": 364,
       "priceTwd": 12020,
       "airline": "中國國際航空",
-      "captured": "2026-12-22T16:38:31.880Z",
+      "captured": "2026-12-24T00:43:17.172Z",
       "url": "https://tw.trip.com/flights/showfarefirst?dcity=KHH&acity=CKG&ddate=2027-12-10&rdate=2027-12-14&class=Y&triptype=RT&quantity=1&locale=zh-TW&curr=TWD"
     }
   ]
